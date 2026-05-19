@@ -3,7 +3,7 @@ name: human-in-loop-feedback-review
 description: Agent implements changes, commits, human reviews and edits, agent learns from all feedback
 license: MIT
 metadata:
-  author: bdevgon_expedia <bdevgon@expediagroup.com>
+  author: Bhaskar Devgon
   created: 2026-03-19
   version: 0.2.0 # x-release-please-version
   tags:
